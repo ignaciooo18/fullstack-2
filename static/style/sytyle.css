@@ -1,0 +1,15 @@
+body {
+background-image: url('../img/img/fondoWeb.png');
+}
+
+.Loginusuario{
+    margin-top: 13%;
+    margin-left: 25%;
+    margin-right: 25%;
+    color: darkred;
+}
+.Ingresar{
+    margin-top: 23%;
+    margin-left: 25%;
+    margin-right: 25%;
+}
