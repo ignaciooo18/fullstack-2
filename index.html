@@ -5,7 +5,8 @@
     <link href="https://getbootstrap.com/docs/5.3/assets/css/docs.css" rel="stylesheet">
     <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
     <meta charset="UTF-8" />
-    <link rel="stylesheet" href="static/style/sytyle.css">
+
+    <link rel="stylesheet" href="static/style/style.css">
     <title>login</title>
 </head>
 <body>
@@ -13,25 +14,12 @@
         <!--navbad-->
         <nav class="navbar navbar-expand-lg bg-body-tertiary">
   <div class="container-fluid">
-    <img src="static/img/img/1.jpeg" alt="logo" width="50" height="50"> 
-    <a class="navbar-brand" href="#">Pethub</a>
+    <img src="static/img/descarga (2).png" alt="logo" width="200" height="65"> 
+    <a class="navbar-brand" href="#"></a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarNav">
+    </button> <div class="collapse navbar-collapse" id="navbarNav">
       <ul class="navbar-nav">
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="home.html">inicio</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">explorar mascotas</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">perfil</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link active"href ="index.html">Login</a>
-        </li>
       </ul>
     </div>
   </div>
@@ -39,17 +27,29 @@
 </header>
 <!--login -->
     <main>
-        <div class = "Loginusuario">
+      <div class="Loginusuario">
         <label for="Usuario" class="form-label">Usuario</label>
-        <input type="text" id="Usuario" class="form-control" aria-describedby="passwordHelpBlock" placeholder="ingresa tu Usuario">
-        <label for="password" class="form-label">contraseña</label>
+        <input type="text" id="Usuario" class="form-control" aria-describedby="passwordHelpBlock" placeholder="ingresa tu Usuario o correo">
+
+        <label for="password" class="form-label">Contraseña</label>
         <input type="password" id="password" class="form-control" aria-describedby="passwordHelpBlock" placeholder="ingresa tu password">
+      </div>
     </main>
 
-    <!--boton-->
+    <!--boton iniciar sesión-->
     <div>
-        <button type="Ingresar" class="btn btn-primary mx-auto d-block">Ingresar</button>
+        <a href="home.html"><button type="Ingresar" class="btn btn-dark mx-auto d-block">Ingresar</button></a>
     </div>
-    
+    <!--Eslogan-->
+    <div class="Eslogan">
+      <h1>Conecta con tus animales de otra forma</h1>
+    </div>
+      <div>
+        <button type="Ingresar" class="btn btn-dark mi-boton">Registrarse</button>
+      </div>
+      <div>
+        <button type="Ingresar" class="btn btn-dark olvide">olvide mi contraseña</button>
+    </div>
+
 </body>
 </html>

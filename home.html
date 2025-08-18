@@ -1,43 +1,68 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://getbootstrap.com/docs/5.3/assets/css/docs.css" rel="stylesheet">
     <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
     <meta charset="UTF-8" />
-    <link rel="stylesheet" href="static/style/sytyle.css">
-    <title>home</title>
+    <link rel="stylesheet" href="static/style/home.css">
+    <title>Home</title>
+</head>
 </head>
 <body>
-        <header>
-        <!--navbad-->
-        <nav class="navbar navbar-expand-lg bg-body-tertiary">
-  <div class="container-fluid">
-    <img src="static/img/img/1.jpeg" alt="logo" width="50" height="50"> 
-    <a class="navbar-brand" href="#">Pethub</a>
+    <!--navdar, barra de selección-->
+ <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="d-flex justify-content-end">
+    <img src="static/img/descarga (2).png" alt="logo" width="200" height="65"> 
+    <a class="navbar-brand" href="#"></a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarNav">
+    </button> <div class="collapse navbar-collapse" id="navbarNav">
       <ul class="navbar-nav">
         <li class="nav-item">
           <a class="nav-link active" aria-current="page" href="home.html">inicio</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="#">explorar mascotas</a>
+
+          <a class="nav-link" href="explorar.html">explorar mascotas</a>
         </li>
         <li class="nav-item">
           <a class="nav-link" href="#">perfil</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link active"href ="index.html">login</a>
         </li>
       </ul>
     </div>
   </div>
 </nav>
-</header>
+<!--boton de ingreso-->
+<a href="index.html"><button type="button" class="btn btn-dark btn-lg cerrar_sesion">Cerrar sesión</button></a>
+<!--foto del perrito-->
+
+  <div class="card" style="width: 13rem;"width ="40">
+    <img src="static/img/CA63DD3A-D1C0-4D9D-A799-794419573EF6.jpg" class="card-img-top" width="150">
+      <div class="card-body">
+        <h5 class="card-title"><strong>Jose ignacio</strong></h5>
+          <p class="card-text">Conozcan a mi nuevo amiguito, se llama max y tiene 3 añitos</p>
+        <a href="https://youtu.be/f2_I2sPTb18?si=WkQysRCfMpDe9Oaw" class="btn btn-primary">Ir al perfil</a>
+      </div>
+      <!--mi otra foto de perrito -->
+  </div>
+    <div class="card carta2" style="width: 16rem;"width ="50">
+    <img src="static/img/descarga (1).jpg" class="card-img-top" alt="10"width="180">
+      <div class="card-body">
+        <h5 class="card-title"><strong>Maria jose</strong></h5>
+          <p class="card-text">Conozcan a mi nuev amiguito, se llama moski y tiene 8 añitos</p>
+        <a href="https://youtu.be/f2_I2sPTb18?si=WkQysRCfMpDe9Oaw" class="btn btn-primary">Ir al perfil</a>
+      </div>
+    </div>
+
+    <div class="card carta3" style="width: 20rem;"width ="50">
+      <img src="static/img/3.jpg" class="card-img-top" alt="10"width="180">
+      <div class="card-body">
+        <h5 class="card-title"><strong>Nadia Gonzales</strong></h5>
+          <p class="card-text">Conozcan a mi nuevo amiguito, se llama bruno y esta recien adoptado</p>
+        <a href="https://youtu.be/f2_I2sPTb18?si=WkQysRCfMpDe9Oaw" class="btn btn-primary">Ir al perfil</a>
+      </div>
+    </div>
 </body>
 </html>
