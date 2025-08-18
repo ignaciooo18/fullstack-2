@@ -1,0 +1,14 @@
+body {
+    background-image: url('../img/fondoHome.jpg');
+    background-size: 95%;
+}
+
+.cerrar_sesion{
+    position: fixed;top: 2%;
+    margin-left: 88%;
+}
+
+.max {
+    position: fixed; top: 20%;
+    margin-left: 50%;
+}
